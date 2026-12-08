@@ -77,8 +77,8 @@ section{
   padding: 1.5em;
   border-radius: 12px;
   box-shadow: 0 0 12px #2F4A63;
- width: 25%;
- height: 10em;
+ width: fit-content;
+ height: fit-content;
 }
 
 /* =========================
