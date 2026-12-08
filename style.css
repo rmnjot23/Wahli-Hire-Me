@@ -56,6 +56,18 @@
   border-radius: 12px;
   box-shadow: 0 0 12px #2F4A63;
 }
+.divA {
+  color: #5B91A3;
+  font-family: Georgia, Garamond ;
+ /** background-image: url("flower.jpg");
+  background-size: cover;
+  background-repeat: repeat-y;
+  background-attachment: fixed;**/
+  margin: 2em auto;
+  padding: 1.5em;
+  border-radius: 12px;
+  box-shadow: 0 0 12px #2F4A63;
+}
 
 /* =========================
    BIO SECTION
