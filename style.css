@@ -18,7 +18,10 @@
 
 }
 section{
-  
+display: grid; /* puts the cards in a grid */
+grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+gap: 16px; /* space between cards */
+}
 }
 
 /* =========================
