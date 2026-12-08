@@ -59,10 +59,7 @@
 .divA {
   color: #5B91A3;
   font-family: Georgia, Garamond ;
- /** background-image: url("flower.jpg");
-  background-size: cover;
-  background-repeat: repeat-y;
-  background-attachment: fixed;**/
+  font-size: 5em;
   margin: 2em auto;
   padding: 1.5em;
   border-radius: 12px;
