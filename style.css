@@ -21,37 +21,12 @@
 /* =========================
    NAVBAR
 ========================= */
-.navbar {
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  height:75px;
-  background-color: #5A7863;
-  padding: 1em 2em;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  color:white;
-}
 
-.navbar {
-  list-style: none;
-  display: flex;
-  justify-content: space-around;
-  gap: 2em;
-  
-  padding: 0;
-}
 
-.navbar a {
- margin-right: 2em;
-  margin-left: 2em; 
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-}
 
-.navbar a:hover {
-  color: #04ff00;
-}
+
+
+
 
 
 
@@ -70,16 +45,16 @@
    CARDS
 ========================= */
 .resource-card {
-  color: #222748;
+  color: #5B91A3;
   font-family: Georgia, Garamond ;
-  background-image: url("flower.jpg");
+ /** background-image: url("flower.jpg");
   background-size: cover;
   background-repeat: repeat-y;
-  background-attachment: fixed;
+  background-attachment: fixed;**/
   margin: 2em auto;
   padding: 1.5em;
   border-radius: 12px;
-  box-shadow: 0 0 12px rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 12px #2F4A63;
 }
 
 /* =========================
