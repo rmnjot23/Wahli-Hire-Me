@@ -84,38 +84,7 @@ section{
 /* =========================
    BIO SECTION
 ========================= */
-.bio { 
-  color:#222748 ;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
 
-.bio-pic img {
-  width: 150px;
-  height: 150px;
-  object-fit: cover;
-}
-
-.bio-text h1 {
-  margin-bottom: 0.2em;
-}
-.pic-name{
-  /*border: 3px solid #5555aa;*/
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  width: 650px;
-  height: 150px;
-  margin-bottom: 8px;
-
-}
-.bio-text h4 {
-  margin-top: 0;
-  font-weight: normal;
-  color:#222748;
-}
 
 /* =========================
    PROJECT LAYOUT
