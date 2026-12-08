@@ -59,13 +59,12 @@
 .divA {
   color: #5B91A3;
   font-family: Georgia, Garamond ;
-  font-size: 0.75em;
+ 
   margin: 2em auto;
   padding: 1.5em;
   border-radius: 12px;
   box-shadow: 0 0 12px #2F4A63;
-  width: 40%;
-  height: 10em;
+ 
 }
 
 /* =========================
