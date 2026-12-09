@@ -56,6 +56,10 @@ gap: 16px; /* space between cards */
   box-shadow: 0 0 12px #2F4A63;
   text-align: center;
 }
+img{
+  height: 25%;
+  width:25%;
+}
 .divA {
   color: #5B91A3;
   font-family: Georgia, Garamond ;
