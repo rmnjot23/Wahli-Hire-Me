@@ -47,16 +47,11 @@ gap: 16px; /* space between cards */
    CARDS
 ========================= */
 .resource-card {
-  display: flex;
-  justify-content: center;
+
   color: #5B91A3;
   font-family: Georgia, Garamond ;
- /** background-image: url("flower.jpg");
-  background-size: cover;
-  background-repeat: repeat-y;
-  background-attachment: fixed;**/
   margin: 2em auto;
-  text-align: center;
+
   border-radius: 12px;
   box-shadow: 0 0 12px #2F4A63;
   width:50%;
