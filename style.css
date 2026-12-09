@@ -57,8 +57,8 @@ gap: 16px; /* space between cards */
   text-align: center;
 }
 img{
-  height: 25%;
-  width:25%;
+  height: 50%;
+  width:50%;
   border-radius: 50%;
 }
 .divA {
